@@ -110,6 +110,16 @@ On relance exactement les mêmes commandes `docker run` des étapes 2 et 3, avec
 
 Résultat : l'article est toujours présent. Les volumes ont conservé la base MySQL et les fichiers de WordPress.
 
+## Étape 8 : envoi sur GitHub
+
+```bash
+git add README.md screenshots
+git commit -m "TP Docker niveau 1 : WordPress + MySQL en CLI"
+git push
+```
+
+![push](screenshots/13-push.png)
+
 ## Erreurs rencontrées et corrections
 
 | Erreur / observation | Pourquoi | Correction |
